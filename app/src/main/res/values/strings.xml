@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">YuiAI</string>
+    <string name="lipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In at sollicitudin tortor, quis elementum ipsum. Aenean rutrum mi quis nunc dictum, vitae ultrices felis volutpat.</string>
+    <string name="time_sample"></string>
+</resources>
